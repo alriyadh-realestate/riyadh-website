@@ -1,0 +1,45 @@
+{
+  "projects": [
+    {
+      "title": "حدائق أكتوبر — مسلسل 3",
+      "details": "قطع 33 و98 و100 · كاش وقسط",
+      "badge": "استلام فوري",
+      "image": "p-hadayek.jpg"
+    },
+    {
+      "title": "أكتوبر الجديدة — الحي الأول",
+      "details": "مجاورة 5 · قطعة 18 · كاش وقسط",
+      "badge": "استلام فوري",
+      "image": "p-october-new.jpg"
+    },
+    {
+      "title": "فيصل — حسن محمد",
+      "details": "العشرين الجديد · خلف كنتاكي فيصل · كاش وقسط",
+      "badge": "استلام فوري",
+      "image": "p-faisal.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "p-hadayek.jpg",
+      "caption": "من مشاريعنا"
+    },
+    {
+      "image": "p-october-new.jpg",
+      "caption": "من مشاريعنا"
+    },
+    {
+      "image": "p-faisal.jpg",
+      "caption": "من مشاريعنا"
+    },
+    {
+      "image": "g-facade.jpg",
+      "caption": "من مشاريعنا"
+    },
+    {
+      "image": "g-brick.jpg",
+      "caption": "من مشاريعنا"
+    }
+  ],
+  "videos": []
+}
