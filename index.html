@@ -36,7 +36,7 @@ section{padding:92px 24px}
 .head .tag{color:var(--gold);font-size:14px}
 .head h2{font-family:'Reem Kufi','Cairo',sans-serif;font-size:clamp(28px,4vw,42px);color:var(--gold2);margin-top:4px}
 .head .rule{width:60px;height:2px;background:var(--gold);margin:14px auto 0}
-.reg{background:var(--navy2);border-block:1px solid var(--line)}
+.reg{background:var(--navy2);border-top:1px solid var(--line)}
 .box{max-width:760px;margin:0 auto;border:1px solid var(--line);padding:42px 38px;background:rgba(11,19,34,.55)}
 .box p.why{text-align:center;color:var(--muted);margin-bottom:26px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -58,7 +58,7 @@ select option{background:#0b1322}
 .proj .body{padding:18px 20px}
 .proj h3{color:var(--gold2);font-size:20px}
 .proj p{color:var(--muted);font-size:15px}
-.past{background:var(--navy2);border-top:1px solid var(--line)}
+.past{border-top:1px solid var(--line)}
 .gal{position:relative;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line)}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .gal:hover img{transform:scale(1.05)}
@@ -79,15 +79,26 @@ footer .s{color:var(--muted);margin:6px 0 24px}
 </head>
 <body>
 <header><div class="brand">الرياض للتطوير العقاري</div>
-<nav><a href="#register">سجّل بياناتك</a><a href="#about">من نحن</a><a href="#past">مشاريعنا</a></nav></header>
+<nav><a href="#about">من نحن</a><a href="#past">مشاريعنا</a><a href="#register">سجّل بياناتك</a></nav></header>
 
 <div class="hero" id="top"><div class="frame"></div>
  <div class="in">
   <div class="eyebrow">في السوق العقاري المصري منذ 1997</div>
   <h1>شركة الرياض للتطوير العقاري</h1>
   <div class="slogan">عندنا <b>انت شريك، مش عميل</b></div>
-  <div class="btns"><a class="btn btn-gold" href="#register">سجّل بياناتك</a><a class="btn btn-ghost" href="#past">شوف مشاريعنا</a></div>
+  <div class="btns"><a class="btn btn-ghost" href="#about">من نحن</a><a class="btn btn-gold" href="#register">سجّل بياناتك</a></div>
  </div></div>
+
+<section class="about" id="about"><div class="wrap">
+ <div class="head reveal"><span class="tag">من نحن</span><h2>حكاية بدأت من 1997</h2><div class="rule"></div></div>
+ <div class="reveal"><p>شركة الرياض للتطوير العقاري موجودة في السوق العقاري من عام 1997، من أيام مؤسسنا المرحوم والدنا، رحمه الله. من يومها وإحنا ماشيين على نفس المبدأ: الثقة قبل البيع، والكلمة قبل العقد.</p><p>على مدار أكثر من 28 سنة، نفذنا أكثر من 35 مشروع، وكسبنا ثقة عملائنا لأننا بنتعامل مع كل واحد فيهم كشريك، مش كعميل. علاقتنا مش بتنتهي عند التسليم، ده وقتها بتبدأ.</p></div>
+ <div class="sig reveal">انت شريك، مش عميل.</div>
+</div></section>
+
+<section class="past" id="past"><div class="wrap">
+ <div class="head reveal"><span class="tag">معرض الصور</span><h2>مشاريعنا</h2><div class="rule"></div></div>
+ <div class="grid" id="galleryGrid"></div>
+</div></section>
 
 <section class="reg" id="register"><div class="wrap">
  <div class="head reveal"><span class="tag">ابدأ من هنا</span><h2>سجّل بياناتك</h2><div class="rule"></div></div>
@@ -108,17 +119,6 @@ footer .s{color:var(--muted);margin:6px 0 24px}
   </form>
   <p class="note">هتتحول لواتساب الشركة وبياناتك مكتوبة جاهزة، تضغط إرسال بس.</p>
  </div></div></section>
-
-<section class="about" id="about"><div class="wrap">
- <div class="head reveal"><span class="tag">من نحن</span><h2>حكاية بدأت من 1997</h2><div class="rule"></div></div>
- <div class="reveal"><p>شركة الرياض للتطوير العقاري موجودة في السوق العقاري من عام 1997، من أيام مؤسسنا المرحوم والدنا، رحمه الله. من يومها وإحنا ماشيين على نفس المبدأ: الثقة قبل البيع، والكلمة قبل العقد.</p><p>على مدار أكثر من 28 سنة، نفذنا أكثر من 35 مشروع، وكسبنا ثقة عملائنا لأننا بنتعامل مع كل واحد فيهم كشريك، مش كعميل. علاقتنا مش بتنتهي عند التسليم، ده وقتها بتبدأ.</p></div>
- <div class="sig reveal">انت شريك، مش عميل.</div>
-</div></section>
-
-<section class="past" id="past"><div class="wrap">
- <div class="head reveal"><span class="tag">معرض الصور</span><h2>مشاريعنا</h2><div class="rule"></div></div>
- <div class="grid" id="galleryGrid"></div>
-</div></section>
 
 <footer>
  <div class="t">شركة الرياض للتطوير العقاري</div>
