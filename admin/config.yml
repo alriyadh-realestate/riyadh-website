@@ -1,6 +1,9 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: alriyadh-realestate/riyadh-website
   branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
 
 media_folder: "uploads"
 public_folder: "uploads"
@@ -13,24 +16,13 @@ collections:
         name: "content"
         file: "content.json"
         fields:
-          - label: "المشاريع الحالية"
-            name: "projects"
-            label_singular: "مشروع"
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - {label: "اسم المشروع", name: "title", widget: "string"}
-              - {label: "التفاصيل", name: "details", widget: "string", hint: "مثال: قطع 33 و98 و100 · كاش وقسط"}
-              - {label: "الشارة", name: "badge", widget: "string", default: "استلام فوري", required: false}
-              - {label: "صورة المشروع", name: "image", widget: "image", required: false}
-          - label: "معرض الصور"
+          - label: "صور المشاريع"
             name: "gallery"
             label_singular: "صورة"
             widget: "list"
-            summary: "{{fields.caption}}"
+            summary: "{{fields.image}}"
             fields:
               - {label: "الصورة", name: "image", widget: "image"}
-              - {label: "التعليق", name: "caption", widget: "string", default: "من مشاريعنا", required: false}
           - label: "فيديوهات يوتيوب"
             name: "videos"
             label_singular: "فيديو"

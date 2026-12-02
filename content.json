@@ -1,63 +1,31 @@
 {
-  "projects": [
-    {
-      "title": "حدائق أكتوبر — مسلسل 3",
-      "details": "قطع 33 و98 و100 · كاش وقسط",
-      "badge": "استلام فوري",
-      "image": "p-hadayek.jpg",
-      "status": "current"
-    },
-    {
-      "title": "أكتوبر الجديدة — الحي الأول",
-      "details": "مجاورة 5 · قطعة 18 · كاش وقسط",
-      "badge": "استلام فوري",
-      "image": "p-october-new.jpg",
-      "status": "current"
-    },
-    {
-      "title": "فيصل — حسن محمد",
-      "details": "العشرين الجديد · خلف كنتاكي فيصل · كاش وقسط",
-      "badge": "استلام فوري",
-      "image": "p-faisal.jpg",
-      "status": "current"
-    }
-  ],
   "gallery": [
     {
-      "image": "p-hadayek.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "p-hadayek.jpg"
     },
     {
-      "image": "p-october-new.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "p-october-new.jpg"
     },
     {
-      "image": "p-faisal.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "p-faisal.jpg"
     },
     {
-      "image": "g-facade.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "g-facade.jpg"
     },
     {
-      "image": "g-brick.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "g-brick.jpg"
     },
     {
-      "image": "g-stone.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "g-stone.jpg"
     },
     {
-      "image": "g-tower.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "g-tower.jpg"
     },
     {
-      "image": "g-office-sign.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "g-office-sign.jpg"
     },
     {
-      "image": "g-night.jpg",
-      "caption": "من أعمالنا السابقة"
+      "image": "g-night.jpg"
     }
   ],
   "videos": []
